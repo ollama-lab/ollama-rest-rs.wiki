@@ -4,7 +4,7 @@ Callback and Stream API are just two different ways for you to interact with the
 
 Callback API is relatively conventional, while Stream API leverages streams. In fact, Stream API was written later during the initial development.
 
-They are completely "styles" to get called.
+They have completely different "styles" to get called.
 
 For example,
 
