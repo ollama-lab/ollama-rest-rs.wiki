@@ -27,6 +27,7 @@ let final_res = ollama.generate(
 Stream API:
 
 ```rust
+// -- snip -- //
 let mut stream = ollama.generate_streamed(&request).await.unwrap();
 
 while let Some(Ok(res)) = stream.next().await {
