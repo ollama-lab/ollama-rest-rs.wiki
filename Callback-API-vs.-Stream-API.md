@@ -42,4 +42,4 @@ while let Some(Ok(res)) = stream.next().await {
 
 I recommend Stream API for most cases. Handling streams is neater than handling a function or a closure (which is even inside an option enum).
 
-However, Stream API will refuse to handle non-streamed responses. So, if you have `stream` field set to `false` in your request, you should use Callback API with `on_stream` set to `None`.
+However, Stream API will refuse to handle non-streamed calls. So, if you have `stream` field set to `false` in your request, you should use Callback API with `on_stream` set to `None`.
